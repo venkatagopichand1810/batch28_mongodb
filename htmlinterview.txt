@@ -1,0 +1,62 @@
+what is HTML5
+major difference b/w html4 vs html5 
+what are the new featues introduced in html5 
+what is the use of <!doctype html>
+is HTML5 is case insensitive 
+what are meta tags 
+what are the semantic elements in html5 
+diff b/w semantic and non-semantic elements 
+give some list of semantic elements 
+what are html attributes 
+diff b/w inline and block elements 
+diff b.w span and div 
+what are the form attributes
+name some input types in html5 
+what is autofocus and autocomplete attribute 
+what is the formvalidate 
+diff b/w select and datalist 
+what are media elements in html5 
+how to embed audio and video in html5 
+what is svg and canvas and its difference 
+diff b/w object and embed 
+what is web storage in html5 
+diff b/w localstorage and sessionstorage and cookie 
+how to remove the item from the localstorage..syntax 
+what is offline appliction cache in html5 
+what is purpose of <progress> element in html5 
+what are ARIA roles in html5 
+what is the purpose of meta viewport 
+what is lazy loading in html5 imges 
+can we use muliple <header> and <footer> semantic tags in the given page
+how to optimize the performance of the html5 pages 
+what are diff html lists 
+how to create table in html5 
+diff rowspan and colspan 
+what is iframe and why we to use 
+create simple login and signup forms in html 
+what is targe _blank 
+how to create tooltip in html 
+what are diff formatting tags in html 
+how to show pdf in html 
+how to validate forms in html 
+diff b/w class and id 
+list the block elements 
+list th inline element
+importance of alt attribute in the img tag 
+what is html web worker 
+what is form action and form method 
+diff b/w radio and checkbox 
+what are html server sent events 
+what is the use of base tag in html 
+where we are going import external styles and js in html 
+what is the purpose of noscript in html 
+can we perform html5 form validation without javascript 
+what are the advantages of using semantic elements for SEO 
+what is the diff b/w display:non and visiblity: hidden in html context 
+diff b/w source and track in media elements 
+what is the <picture> element 
+what are the best practices to make the HTML SEO friendly 
+what is the use of aria-label, role attributes in html
+
+
+

@@ -1,0 +1,21 @@
+// Aggregation => cummulation (summarized results)
+
+// Aggregation it is a process to analyse and tranform the documents into collecion of summarized results
+
+//RDBMS mysql (group by, sum, avg, count)
+
+// db.collectionName.aggregate([
+// {filtering}
+// {projection}
+// {grouping}
+//])
+
+
+$match ->filtering the documents
+$group -> group the documents and cal
+$project -> projection 
+$sort -> sorting the documents
+$limit
+$skip -> skip the documents
+$count -> count the documents
+$avg, $sum, $min, $max -> Aggregation operators inside the $group
